@@ -18,9 +18,7 @@ const PORT = process.env.PORT || 5000;
 // FRONTEND_URL can be a single origin or a comma-separated list
 // (e.g. your Netlify URL) — set it in Render's environment variables.
 const allowedOrigins = [
-    'https://e-commerce-t6u6.onrender.com',
-    'https://e-commerce-t6u6.onrender.com',
-    'https://e-commerce-t6u6.onrender.com',
+    'https://vishal-mega-mart.netlify.app',
     ...(process.env.FRONTEND_URL ? process.env.FRONTEND_URL.split(',').map(u => u.trim()) : [])
 ];
 
