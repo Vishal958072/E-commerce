@@ -18,5 +18,17 @@
   },
   "devDependencies": {
     "nodemon": "^2.0.20"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sumit705S/E-commerce.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sumit705S/E-commerce/issues"
+  },
+  "homepage": "https://github.com/Sumit705S/E-commerce#readme"
 }
